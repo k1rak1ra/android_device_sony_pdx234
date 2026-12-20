@@ -22,6 +22,9 @@
 # definition file).
 #
 
+# Enable extendrom
+$(call inherit-product, vendor/extendrom/config/common.mk)
+
 # Inherit from sony sm8550-common
 $(call inherit-product, device/sony/sm8550-common/common.mk)
 
