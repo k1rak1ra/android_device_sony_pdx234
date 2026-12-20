@@ -25,6 +25,9 @@
 # Enable extendrom
 $(call inherit-product, vendor/extendrom/config/common.mk)
 
+# Enable gapps
+$(call inherit-product, vendor/gapps/arm64/arm64-vendor.mk)
+
 # Inherit from sony sm8550-common
 $(call inherit-product, device/sony/sm8550-common/common.mk)
 
